@@ -1,0 +1,37 @@
+.header {
+  background-color: #2196F3;
+  display: flex;
+  padding: 0 60px;
+  height: 64px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 0 16px;
+  }
+}
+
+.tab {
+  height: 64px;
+  padding: 8px 20px;
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s ease;
+  outline: none;
+}
+
+.tab:hover:not(.activeTab) {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.activeTab {
+  background: #1E88E5;
+  color: #fff;
+}
